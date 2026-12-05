@@ -18,7 +18,7 @@ This theoretical bedrock is materialized through `immortal-inference`, acting as
 
 ---
 
-### Akasha CIS-1 Hardware Structural Advantages Over Software
+### Akasha CIS-1 Hardware Structural Advantages Over Software (WIP)
 
 By offloading Zero-Drift Linguistic Containment and Tensor-Topology Calculus from a fluid software application directly onto dedicated physical silicon like the Akasha CIS-1, the architecture provides distinct structural, mathematical, and mechanical benefits that software alone cannot replicate:
 
