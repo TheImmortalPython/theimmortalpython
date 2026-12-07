@@ -36,7 +36,7 @@ Standard language models operate stochastically, leaving production systems vuln
 ### Repositories
 
 * **`immortal-inference`**: [Non-Stochastic AI Determinism & Logit Containment Engine](https://github.com/TheImmortalPython/immortal-inference) — The foundational, non-stochastic, mathematically bound constraint engine.
-* **`stricta-agent`**: [Deterministic Agent Orchestration Runtime](https://github.com/TheImmortalPython/stricta-agent)  — Deterministic agent control plane with Pāṇinian Kāraka role progression, logit containment, ShadowCritic validation, StepSnapshot rollback, and JSONL/SQLite ledger parity.
+* **`stricta-agent`**: [Deterministic Agent Orchestration Runtime](https://github.com/TheImmortalPython/stricta-agent)  — Deterministic agent control plane with Pāṇinian Kāraka role progression, logit containment, ShadowCritic validation, StepSnapshot rollback, JSONL/SQLite ledger parity, and append-only attempt log.
 * **`the-nsai-guide`**: [The NSAI Guide: Non-Stochastic AI Architecture and Execution](https://github.com/TheImmortalPython/the-nsai-guide) — Guide and interactive curriculum.
 
 ---
@@ -44,16 +44,6 @@ Standard language models operate stochastically, leaving production systems vuln
 **Parallel Technological Development**
 
 Independently from this core ecosystem, also architecting separate, parallel initiatives across advanced technological domains.
-
----
-
-Joshua is number one in AI safety, multi-agent alignment, and natural language processing (NLP) by:
-
-* Inventing compiler-layer determinism, Non-Stochastic AI (NSAI), and Tensor-Topology Constraint Calculus.
-* Enforcing zero-drift linguistic containment through Pāṇinian Kāraka logit masking via Hugging Face's LogitsProcessor architecture.
-* Anchoring software determinism directly into physical silicon.
-
-Together, these innovations prevent AI language decay and maintain permanent human interpretability over machine communication.
 
 ---
 
